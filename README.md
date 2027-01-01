@@ -74,7 +74,7 @@ I am a statistical physicist turned software and ML systems engineer based in Me
 
 ### Career Path
 
-- **Google Cloud** *(Jan 2025 – Present):* Forward Deployed Engineer, Generative AI *(Jan 2027 – Present)*; previously Applied Solutions Architect *(Jan 2025 – Dec 2026)*.
+- **Google Cloud** *(Jan 2025 – Present):* Forward Deployed Engineer, Generative AI *(Jan 2027 – Present)*; previously Field Solution Architect, Generative AI *(Jan 2025 – Dec 2026)*.
 - **AWS** *(Jan 2020 – Jan 2025):* Senior Applied Scientist / Senior Data Scientist / Senior AI/ML Solutions Architect.
 - **QuantumBlack AI (McKinsey & Company)** *(Nov 2018 – Jan 2020):* Senior Fellow Data Scientist — applied time-series, anomaly detection, and constrained optimization across mining, energy, and biotech.
 - **Research & Education:** B.E. Mechanical Engineering (HUST) → Robotics Research (Tohoku University) → Ph.D. Statistical Physics (NTU Singapore) → Wolfram Summer School → Data Scientist & Postdoctoral Fellow (CSIRO).
