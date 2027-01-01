@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="176" viewBox="0 0 896 176" role="img" aria-labelledby="hero-title-light hero-desc-light">
+  <title id="hero-title-light">Baichuan Sun, Ph.D.</title>
+  <desc id="hero-desc-light">Forward Deployed Engineer, Generative AI at Google Cloud in Melbourne, Australia.</desc>
+  <defs>
+    <clipPath id="hero-clip-light">
+      <rect x="0.5" y="0.5" width="895" height="175" rx="12"/>
+    </clipPath>
+    <linearGradient id="hero-bg-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef4ff"/>
+    </linearGradient>
+    <linearGradient id="hero-stripe-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .f { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-rendering: geometricPrecision; }
+    .flow-a { stroke-dasharray: 10 22; animation: flowA 8.5s linear infinite; }
+    .flow-b { stroke-dasharray: 8 20; animation: flowB 10.5s linear infinite; }
+    .pulse-a { animation: pulse 4.6s ease-in-out infinite; }
+    .pulse-b { animation: pulse 5.8s ease-in-out 1.6s infinite; }
+    .drift-a { animation: driftA 7.5s ease-in-out infinite; }
+    .drift-b { animation: driftB 9.2s ease-in-out infinite; }
+    @keyframes flowA { from { stroke-dashoffset: 128; } to { stroke-dashoffset: 0; } }
+    @keyframes flowB { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 112; } }
+    @keyframes pulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 0.95; } }
+    @keyframes driftA { 0%, 100% { transform: translate(0px, 0px); opacity: 0.6; } 50% { transform: translate(4px, -3px); opacity: 0.95; } }
+    @keyframes driftB { 0%, 100% { transform: translate(0px, 0px); opacity: 0.5; } 50% { transform: translate(-4px, 3px); opacity: 0.9; } }
+    @media (prefers-reduced-motion: reduce) {
+      .flow-a, .flow-b, .pulse-a, .pulse-b, .drift-a, .drift-b { animation: none; }
+    }
+  </style>
+  <g clip-path="url(#hero-clip-light)">
+    <rect x="0" y="0" width="896" height="176" fill="url(#hero-bg-light)"/>
+    <rect x="0" y="0" width="896" height="3.5" fill="url(#hero-stripe-light)"/>
+    <!-- Subtle phase-space / distributed collective lattice (positioned clear of subtitle baseline) -->
+    <g transform="translate(612, 16)" fill="none">
+      <line x1="18" y1="30" x2="96" y2="16" stroke="#cbd5e1" stroke-opacity="0.65" stroke-width="1.2"/>
+      <line x1="96" y1="16" x2="180" y2="30" stroke="#cbd5e1" stroke-opacity="0.65" stroke-width="1.2"/>
+      <line x1="180" y1="30" x2="246" y2="14" stroke="#cbd5e1" stroke-opacity="0.65" stroke-width="1.2"/>
+      <line x1="18" y1="30" x2="68" y2="76" stroke="#cbd5e1" stroke-opacity="0.65" stroke-width="1.2"/>
+      <line x1="96" y1="16" x2="142" y2="68" stroke="#cbd5e1" stroke-opacity="0.65" stroke-width="1.2"/>
+      <line x1="180" y1="30" x2="218" y2="82" stroke="#cbd5e1" stroke-opacity="0.65" stroke-width="1.2"/>
+      <line x1="68" y1="76" x2="142" y2="68" stroke="#cbd5e1" stroke-opacity="0.65" stroke-width="1.2"/>
+      <line x1="142" y1="68" x2="218" y2="82" stroke="#cbd5e1" stroke-opacity="0.65" stroke-width="1.2"/>
+      <line x1="68" y1="76" x2="118" y2="104" stroke="#cbd5e1" stroke-opacity="0.65" stroke-width="1.1"/>
+      <line x1="142" y1="68" x2="184" y2="104" stroke="#cbd5e1" stroke-opacity="0.65" stroke-width="1.1"/>
+      <line x1="218" y1="82" x2="252" y2="56" stroke="#cbd5e1" stroke-opacity="0.65" stroke-width="1.1"/>
+      <path class="flow-a" d="M18 30 L96 16 L142 68 L218 82" stroke="#2563eb" stroke-width="1.5" stroke-opacity="0.5" stroke-linecap="round"/>
+      <path class="flow-b" d="M68 76 L142 68 L180 30 L246 14" stroke="#0d9488" stroke-width="1.35" stroke-opacity="0.42" stroke-linecap="round"/>
+      <circle cx="18" cy="30" r="3.2" fill="#94a3b8" opacity="0.6"/>
+      <circle class="pulse-a" cx="96" cy="16" r="4" fill="#2563eb"/>
+      <circle cx="180" cy="30" r="3.2" fill="#94a3b8" opacity="0.65"/>
+      <circle class="pulse-b" cx="246" cy="14" r="3.2" fill="#0d9488"/>
+      <circle cx="68" cy="76" r="3.2" fill="#94a3b8" opacity="0.55"/>
+      <circle class="drift-a" cx="142" cy="68" r="4.8" fill="#2563eb"/>
+      <circle class="drift-b" cx="218" cy="82" r="3.8" fill="#0d9488"/>
+      <circle cx="118" cy="104" r="2.6" fill="#94a3b8" opacity="0.45"/>
+      <circle cx="184" cy="104" r="2.6" fill="#94a3b8" opacity="0.45"/>
+      <circle cx="252" cy="56" r="2.6" fill="#94a3b8" opacity="0.45"/>
+    </g>
+    <text class="f" x="36" y="52" font-size="12" font-weight="600" letter-spacing="1.2" fill="#1a56db">MELBOURNE, AUSTRALIA  ·  GOOGLE CLOUD</text>
+    <text class="f" x="36" y="94" font-size="32" font-weight="700" letter-spacing="-0.4" fill="#1f2328">Baichuan Sun, Ph.D.</text>
+    <text class="f" x="36" y="122" font-size="15.5" font-weight="600" fill="#2c333b">Forward Deployed Engineer, Generative AI</text>
+    <text class="f" x="36" y="148" font-size="13" fill="#59636e">From distributed GPU infrastructure &amp; post-training to production enterprise AI platforms.</text>
+  </g>
+  <rect x="0.5" y="0.5" width="895" height="175" rx="12" fill="none" stroke="#d1d9e0"/>
+</svg>

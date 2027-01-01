@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="86" viewBox="0 0 896 86" role="img" aria-labelledby="tl-title-light">
+  <title id="tl-title-light">Career progression: HUST and NTU Ph.D., CSIRO, QuantumBlack, AWS, Google Cloud.</title>
+  <style>.f { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-rendering: geometricPrecision; }</style>
+  <line x1="92" y1="24" x2="804" y2="24" stroke="#d1d9e0" stroke-width="2" stroke-linecap="round"/>
+  <line x1="626" y1="24" x2="804" y2="24" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="92" cy="24" r="5" fill="#94a3b8"/>
+  <text class="f" x="92" y="50" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2328">HUST · NTU Ph.D.</text>
+  <text class="f" x="92" y="68" text-anchor="middle" font-size="12" fill="#59636e">Stat. Physics · Tohoku</text>
+  <circle cx="270" cy="24" r="5" fill="#94a3b8"/>
+  <text class="f" x="270" y="50" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2328">CSIRO</text>
+  <text class="f" x="270" y="68" text-anchor="middle" font-size="12" fill="#59636e">2015–2018 · Postdoc</text>
+  <circle cx="448" cy="24" r="5" fill="#94a3b8"/>
+  <text class="f" x="448" y="50" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2328">QuantumBlack</text>
+  <text class="f" x="448" y="68" text-anchor="middle" font-size="12" fill="#59636e">2018–2020 · McKinsey</text>
+  <circle cx="626" cy="24" r="5.5" fill="#2563eb" opacity="0.72"/>
+  <text class="f" x="626" y="50" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2328">AWS</text>
+  <text class="f" x="626" y="68" text-anchor="middle" font-size="12" fill="#59636e">2020–2025 · DS / AS / SA</text>
+  <circle cx="804" cy="24" r="10.5" fill="#bfdbfe"/>
+  <circle cx="804" cy="24" r="6" fill="#2563eb"/>
+  <text class="f" x="804" y="50" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2328">Google Cloud</text>
+  <text class="f" x="804" y="68" text-anchor="middle" font-size="12" font-weight="600" fill="#1a56db">2025–Now · FSA → FDE</text>
+</svg>

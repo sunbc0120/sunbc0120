@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="72" viewBox="0 0 896 72" role="img" aria-labelledby="metrics-title-light">
+  <title id="metrics-title-light">Selected public milestones: 138K+ DenseClus downloads, +6.2 pp Gemma 3 1B MATH-500 lift, GTC 2026 reference and two Google Cloud Blog roundups, MBIE 2027 independent panel member.</title>
+  <style>.f { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; text-rendering: geometricPrecision; }</style>
+  <rect x="0.5" y="0.5" width="895" height="71" rx="10" fill="#f6f8fa" stroke="#dfe5ec"/>
+  <text class="f" x="112" y="33" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2328">138K+</text>
+  <text class="f" x="112" y="53" text-anchor="middle" font-size="12" fill="#59636e">DenseClus PyPI downloads</text>
+  <line x1="224" y1="15" x2="224" y2="57" stroke="#d1d9e0" stroke-width="1"/>
+  <text class="f" x="336" y="33" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2328">+6.2 pp</text>
+  <text class="f" x="336" y="53" text-anchor="middle" font-size="12" fill="#59636e">Gemma 3 1B MATH-500 lift</text>
+  <line x1="448" y1="15" x2="448" y2="57" stroke="#d1d9e0" stroke-width="1"/>
+  <text class="f" x="560" y="33" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2328">GTC 2026</text>
+  <text class="f" x="560" y="53" text-anchor="middle" font-size="12" fill="#59636e">Referenced · 2× Cloud Blog</text>
+  <line x1="672" y1="15" x2="672" y2="57" stroke="#d1d9e0" stroke-width="1"/>
+  <text class="f" x="784" y="33" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2328">MBIE 2027</text>
+  <text class="f" x="784" y="53" text-anchor="middle" font-size="12" fill="#59636e">Independent panel member</text>
+</svg>
